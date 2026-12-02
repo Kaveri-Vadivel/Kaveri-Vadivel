@@ -12,6 +12,21 @@ Welcome to my GitHub profile! I'm a B.Tech Information Technology student passio
 - 🤖 Interested in Artificial Intelligence and Machine Learning.
 - 🌱 Continuously learning and building practical projects.
 
+### 💼 Experience
+
+**Data Analytics Intern | Nirmaan WAISE Skill Center**
+
+- Gained practical exposure to data analytics and data preprocessing.
+- Worked on Smart City Complaint Analysis and E-Commerce Return Rate Investigation projects.
+- Applied data analysis and visualization techniques to identify patterns and generate insights.
+
+**Web Design and Development Intern | Technohacks Solutions Pvt. Ltd.**
+
+- Gained hands-on experience in web design and application development.
+- Developed a Personal Finance Tracker to manage income and expenses.
+- Built a Simple Blog Application with blog creation and management functionalities.
+- Strengthened practical web development and problem-solving skills.
+
 ### 🛠️ Technical Skills
 
 **Programming:** Python, JavaScript
@@ -34,12 +49,6 @@ Welcome to my GitHub profile! I'm a B.Tech Information Technology student passio
 
 - **Smart City Complaint Analysis** – Analyzed civic complaints to understand service performance, complaint trends and geographic patterns.
 
-- **AI HR Recruitment Assistant** – An AI-oriented recruitment assistance project.
-  
-- **Data Analytics Internship** · Nirmaan WAISE Skill Center
-  
-- **Web Design and Development Internship** · Technohacks Solutions Pvt. Ltd.
-
 ### 🎓 Certifications
 
 - Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate
@@ -49,9 +58,10 @@ Welcome to my GitHub profile! I'm a B.Tech Information Technology student passio
 
 ### 📫 Connect With Me
 
-- GitHub: https://github.com/Kaveri-Vadivel
-- LinkedIn: www.linkedin.com/in/kaveri-vadivel-7287353a0
+- GitHub: [Kaveri-Vadivel](https://github.com/Kaveri-Vadivel)
+- LinkedIn: Add your LinkedIn profile URL here
 
 ---
 
 ⭐ Thanks for visiting my profile!
+
