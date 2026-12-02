@@ -59,7 +59,7 @@ Welcome to my GitHub profile! I'm a B.Tech Information Technology student passio
 ### 📫 Connect With Me
 
 - GitHub: [Kaveri-Vadivel](https://github.com/Kaveri-Vadivel)
-- LinkedIn: Add your LinkedIn profile URL here
+- LinkedIn: https://www.linkedin.com/in/kaveri-vadivel-7287353a0/
 
 ---
 
