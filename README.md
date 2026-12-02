@@ -35,6 +35,10 @@ Welcome to my GitHub profile! I'm a B.Tech Information Technology student passio
 - **Smart City Complaint Analysis** – Analyzed civic complaints to understand service performance, complaint trends and geographic patterns.
 
 - **AI HR Recruitment Assistant** – An AI-oriented recruitment assistance project.
+  
+- **Data Analytics Internship** · Nirmaan WAISE Skill Center
+  
+- **Web Design and Development Internship** · Technohacks Solutions Pvt. Ltd.
 
 ### 🎓 Certifications
 
